@@ -1,0 +1,7 @@
+# Ignore Wordwp-content/ai1wm-backups/
+*.wpress
+node_modules/
+*.zip
+*.tar
+*.gz
+*.rar
